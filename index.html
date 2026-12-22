@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8">
 <title>Ordu Kafe</title>
-<meta name="claude:search" content="Asker temalı bir kahve dükkânının tek sayfalık tanıtım sitesi. Ana sayfa, dört kahvelik kısa bir menü büyütülebilen fotoğraflardan oluşan bir galeri ve örnek rezervasyon formu var. Koyu haki zemin, kum rengi yazı, 24 saatlik kadran içinde kahve fotoğrafı. Kafe sitesi, coffee shop landing page.">
+<meta name="claude:search" content="Asker temalı bir kahve dükkânının tek sayfalık tanıtım sitesi. Ana sayfa, dört kahvelik kısa bir menü büyütülebilen çizimlerden oluşan bir galeri ve örnek rezervasyon formu var. Koyu haki zemin, kum rengi yazı, 24 saatlik kadran içinde kahve çizimi. Kafe sitesi, coffee shop landing page.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&display=swap">
 <style>
@@ -36,7 +36,7 @@ h1{font-size:clamp(38px,5vw,60px)}.hero p{font-size:19px;color:var(--mut);margin
 <main>
 <section class="hero pad" id="ana"><div class="in">
 <div><h1>Nöbetten önce, nöbetten sonra kahve</h1><p>Asker temalı bir kahve molası. Az çeşit var, hepsi sipariş gelince hazırlanıyor.</p><div class="cta"><a class="btn" href="#menu">Menüye bak</a><a class="btn o" href="#resimler">Resimleri gör</a></div></div>
-<div class="dial"><img src="foto/kupa.jpg" alt="Kahve çekirdeklerinin ortasında bir fincan sade kahve" width="500" height="500">
+<div class="dial"><img src="foto/kupa.svg" alt="Kahve çekirdeklerinin ortasında bir fincan sade kahve" width="500" height="500">
 <svg viewBox="0 0 500 500" aria-hidden="true"><circle cx="250" cy="250" r="182" fill="none" stroke="#dcc48c" stroke-width="3"/><circle cx="250" cy="250" r="224" fill="none" stroke="#7d8262" stroke-width="16" pathLength="96" stroke-dasharray=".35 .65"/><circle cx="250" cy="250" r="221" fill="none" stroke="#dcc48c" stroke-width="22" pathLength="24" stroke-dasharray=".14 .86" stroke-dashoffset=".07"/>
 <g class="tara"><path d="M250 6l11 20h-22z" fill="#e8743b"/><circle cx="250" cy="250" r="196" fill="none" stroke="#e8743b" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="14 86" transform="rotate(-90 250 250)"/></g></svg></div>
 </div></section>
@@ -50,10 +50,10 @@ h1{font-size:clamp(38px,5vw,60px)}.hero p{font-size:19px;color:var(--mut);margin
 @media(max-width:1000px){.list{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.list{gap:12px}.list div{padding:13px}.list h3{font-size:18px}.list p{font-size:14.5px}.list b{font-size:21px}}
 </style>
 <section class="band pad" id="menu"><div class="in"><h2>Menü</h2><p class="lead">Dört kahve, fazlası yok.</p><div class="list">
-<article><img src="foto/filtre.jpg" alt="Haki masada bir kupa filtre kahve ve çekirdek kavanozu"><div><h3>Filtre kahve</h3><p>Yavaş demlenir, sade ve uzun içimlidir.</p><b>90 TL</b></div></article>
-<article><img src="foto/cappuccino.jpg" alt="Köpüğünde kalp deseni olan cappuccino"><div><h3>Cappuccino</h3><p>Espresso, sıcak süt ve bol köpük.</p><b>120 TL</b></div></article>
-<article><img src="foto/espresso.jpg" alt="Beyaz küçük fincanda espresso"><div><h3>Espresso</h3><p>Küçük fincan, yoğun tat. Kısa molalık.</p><b>80 TL</b></div></article>
-<article><img src="foto/latte.jpg" alt="Köpüğünde yaprak deseni olan latte"><div><h3>Latte</h3><p>Bol sütlü, yumuşak içimli, ince köpüklü.</p><b>125 TL</b></div></article>
+<article><img src="foto/filtre.svg" alt="Haki masada bir kupa filtre kahve ve çekirdek kavanozu"><div><h3>Filtre kahve</h3><p>Yavaş demlenir, sade ve uzun içimlidir.</p><b>90 TL</b></div></article>
+<article><img src="foto/cappuccino.svg" alt="Köpüğünde kalp deseni olan cappuccino"><div><h3>Cappuccino</h3><p>Espresso, sıcak süt ve bol köpük.</p><b>120 TL</b></div></article>
+<article><img src="foto/espresso.svg" alt="Beyaz küçük fincanda espresso"><div><h3>Espresso</h3><p>Küçük fincan, yoğun tat. Kısa molalık.</p><b>80 TL</b></div></article>
+<article><img src="foto/latte.svg" alt="Köpüğünde yaprak deseni olan latte"><div><h3>Latte</h3><p>Bol sütlü, yumuşak içimli, ince köpüklü.</p><b>125 TL</b></div></article>
 </div><p class="not">Fiyatlar örnektir.</p></div></section>
 
 <style>
@@ -65,10 +65,10 @@ dialog{border:0;padding:0;background:var(--bg);color:var(--ink);border-radius:12
 dialog div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px}dialog button{min-height:44px;padding:0 18px;border:0;border-radius:6px;background:var(--kum);color:#14180f;font-weight:800}
 </style>
 <section class="band pad" id="resimler"><div class="in"><h2>Resimler</h2><p class="lead">Büyütmek için bir fotoğrafa dokun.</p><div class="gal">
-<button type="button"><img src="foto/dag.jpg" alt="Karlı dağlara karşı taş masada kahve makinesi ve beyaz fincanlar"><span>Dağa karşı filtre kahve</span></button>
-<button type="button"><img src="foto/demleme.jpg" alt="Cam kupaya dökülen kahve"><span>Taze demleme</span></button>
-<button type="button"><img src="foto/cekirdek.jpg" alt="Kavrulmuş kahve çekirdekleri"><span>Kavrulmuş çekirdek</span></button>
-<button type="button"><img src="foto/ates.jpg" alt="Gün batımında açık arazide yanan kamp ateşi"><span>Akşam kamp ateşi</span></button>
+<button type="button"><img src="foto/dag.svg" alt="Karlı dağlara karşı taş masada kahve makinesi ve beyaz fincanlar"><span>Dağa karşı filtre kahve</span></button>
+<button type="button"><img src="foto/demleme.svg" alt="Cam kupaya dökülen kahve"><span>Taze demleme</span></button>
+<button type="button"><img src="foto/cekirdek.svg" alt="Kavrulmuş kahve çekirdekleri"><span>Kavrulmuş çekirdek</span></button>
+<button type="button"><img src="foto/ates.svg" alt="Gün batımında açık arazide yanan kamp ateşi"><span>Akşam kamp ateşi</span></button>
 </div></div></section>
 <style>
 #rezervasyon{background:var(--sur)}#rezervasyon .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:36px 64px;align-items:start}
@@ -91,7 +91,7 @@ footer{background:#0d1009}.kamo{display:block;width:100%;height:44px}footer .in{
 </style>
 <footer><svg class="kamo" aria-hidden="true"><defs><pattern id="k" width="240" height="88" patternUnits="userSpaceOnUse"><rect width="240" height="88" fill="#4b5530"/><path d="M8 8q30-16 60 0t30 24-40 14-50-38z" fill="#23291a"/><path d="M120 0q40-6 52 14t-20 28-46-14 14-28zM196 20q22-8 36 6t-8 20-40-6 12-20z" fill="#747a4a"/><path d="M84 26q18-8 34 2t-6 16-28-18zM170 2q14-4 24 4t-10 12-14-16z" fill="#a8935a"/></pattern></defs><rect width="100%" height="44" fill="url(#k)"/></svg>
 <div class="pad"><div class="in"><div><strong>Ordu Kafe</strong><p>Ödev için hazırlanmış bir tasarımdır. Hiçbir resmî kurumla bağlantısı yoktur.</p></div>
-<p id="kaynak">Fotoğraflar <a href="https://wordpress.org/photos/">WordPress Photo Directory</a> arşivinden, CC0 lisanslı. Çekenler: <a href="https://wordpress.org/photos/photo/69867e45ee/">12Dot</a>, <a href="https://wordpress.org/photos/photo/3996acf821/">Roberto Mora</a>, <a href="https://wordpress.org/photos/photo/9536a23129/">Manjil Aryal</a>, <a href="https://wordpress.org/photos/photo/279694bfaa/">Ludwig You</a>, Alina Kakshapati (<a href="https://wordpress.org/photos/photo/20268ae9cd/">latte</a>, <a href="https://wordpress.org/photos/photo/68868a2dec/">dağ</a>), <a href="https://wordpress.org/photos/photo/69369d47c3/">danimal2026</a>, <a href="https://wordpress.org/photos/photo/12961feeb9/">Chuck Grimmett</a>, <a href="https://wordpress.org/photos/photo/366678f35f/">Chetan Vaghela</a>.</p></div></div></footer>
+<p id="kaynak">Sayfadaki görseller bu site için yapay zekâ ile koddan çizildi; dışarıdan hiçbir fotoğraf kullanılmadı.</p></div></div></footer>
 <script>{const d=document.getElementById('buyuk'),i=d.querySelector('img'),s=d.querySelector('span');
 document.querySelectorAll('.gal button').forEach(b=>b.addEventListener('click',()=>{const g=b.querySelector('img');i.src=g.src;i.alt=g.alt;s.textContent=b.textContent.trim();d.showModal()}));
 d.querySelector('button').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d)d.close()});
