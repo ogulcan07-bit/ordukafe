@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Ordu Kafe</title>
+<meta name="claude:search" content="Asker temalı bir kahve dükkânının tek sayfalık tanıtım sitesi. Ana sayfa, dört kahvelik kısa bir menü büyütülebilen fotoğraflardan oluşan bir galeri ve örnek rezervasyon formu var. Koyu haki zemin, kum rengi yazı, 24 saatlik kadran içinde kahve fotoğrafı. Kafe sitesi, coffee shop landing page.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#14180f;--sur:#1d2316;--haki:#4b5530;--ink:#f0ead8;--mut:#b9b69f;--line:#363d29;--kum:#dcc48c}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,figure{margin:0}h1,h2{font-weight:500;line-height:1.06;letter-spacing:-.02em;text-wrap:balance}h2{font-size:clamp(32px,4vw,46px)}
+img{display:block;width:100%;object-fit:cover}button{font:inherit;color:inherit;cursor:pointer}a{color:inherit}
+.pad{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}.in{max-width:1240px;margin:auto}.band{padding-block:clamp(56px,7vw,104px)}
+.lead{color:var(--mut);margin-top:14px;max-width:56ch}
+:focus-visible{outline:3px solid var(--kum);outline-offset:3px;border-radius:4px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.top{position:sticky;top:0;z-index:9;background:#14180ff2;border-bottom:1px solid var(--line)}
+.top .in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;text-decoration:none;white-space:nowrap}.brand svg{width:32px;height:32px}
+nav{display:flex;gap:4px}nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:6px;text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}nav a:hover{background:var(--haki)}
+@media(max-width:560px){.top{position:static}.top .in{flex-wrap:wrap;gap:0;padding-top:10px}nav{width:100%;justify-content:space-between;margin:0 -8px;width:calc(100% + 16px)}nav a{padding:0 8px;font-size:15px}html{scroll-padding-top:0}}
+.hero{background:radial-gradient(circle at 76% 50%,#4b553088,transparent 58%);padding-block:clamp(36px,5vw,72px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px 64px;align-items:center}
+h1{font-size:clamp(38px,5vw,60px)}.hero p{font-size:19px;color:var(--mut);margin-top:18px;max-width:40ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:6px;font-weight:800;text-decoration:none;background:var(--kum);color:#14180f}.btn:hover{background:#efdcab}
+.btn.o{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px #7d8262}.btn.o:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.dial{position:relative;width:min(100%,520px);aspect-ratio:1;justify-self:end}.dial img{position:absolute;inset:15%;width:70%;height:70%;border-radius:50%}
+.dial svg{position:absolute;inset:0;width:100%;height:100%}.dial text{font:600 17px Manrope,sans-serif;fill:var(--kum)}
+.tara{transform-origin:250px 250px;animation:don 60s linear infinite}@keyframes don{to{transform:rotate(360deg)}}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}.dial{justify-self:center;width:min(100%,400px)}}
+</style>
+<header class="top"><div class="in pad" style="max-width:none"><a class="brand" href="#ana"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#4b5530"/><path d="M7 15l9-7 9 7v4l-9-7-9 7zM7 23l9-7 9 7v4l-9-7-9 7z" fill="#dcc48c"/></svg>Ordu Kafe</a>
+<nav aria-label="Sayfa"><a href="#ana">Ana sayfa</a><a href="#menu">Menü</a><a href="#resimler">Resimler</a><a href="#rezervasyon">Rezervasyon</a></nav></div></header>
+<main>
+<section class="hero pad" id="ana"><div class="in">
+<div><h1>Nöbetten önce, nöbetten sonra kahve</h1><p>Asker temalı bir kahve molası. Az çeşit var, hepsi sipariş gelince hazırlanıyor.</p><div class="cta"><a class="btn" href="#menu">Menüye bak</a><a class="btn o" href="#resimler">Resimleri gör</a></div></div>
+<div class="dial"><img src="foto/kupa.jpg" alt="Kahve çekirdeklerinin ortasında bir fincan sade kahve" width="500" height="500">
+<svg viewBox="0 0 500 500" aria-hidden="true"><circle cx="250" cy="250" r="182" fill="none" stroke="#dcc48c" stroke-width="3"/><circle cx="250" cy="250" r="224" fill="none" stroke="#7d8262" stroke-width="16" pathLength="96" stroke-dasharray=".35 .65"/><circle cx="250" cy="250" r="221" fill="none" stroke="#dcc48c" stroke-width="22" pathLength="24" stroke-dasharray=".14 .86" stroke-dashoffset=".07"/>
+<g class="tara"><path d="M250 6l11 20h-22z" fill="#e8743b"/><circle cx="250" cy="250" r="196" fill="none" stroke="#e8743b" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="14 86" transform="rotate(-90 250 250)"/></g></svg></div>
+</div></section>
+
+<style>
+#menu{background:var(--haki)}#menu .lead{color:#e3dfc8}
+.list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:36px}
+.list article{background:var(--bg);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}.list img{aspect-ratio:6/5}
+.list div{padding:18px;display:flex;flex-direction:column;flex:1;gap:4px}.list h3{font-size:21px;font-weight:600;line-height:1.25}.list p{color:var(--mut);font-size:15.5px;line-height:1.5}.list b{margin-top:auto;padding-top:12px;font-size:24px;font-weight:500;color:var(--kum)}
+.not{margin-top:16px;font-size:14px;color:#e3dfc8}
+@media(max-width:1000px){.list{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.list{gap:12px}.list div{padding:13px}.list h3{font-size:18px}.list p{font-size:14.5px}.list b{font-size:21px}}
+</style>
+<section class="band pad" id="menu"><div class="in"><h2>Menü</h2><p class="lead">Dört kahve, fazlası yok.</p><div class="list">
+<article><img src="foto/filtre.jpg" alt="Haki masada bir kupa filtre kahve ve çekirdek kavanozu"><div><h3>Filtre kahve</h3><p>Yavaş demlenir, sade ve uzun içimlidir.</p><b>90 TL</b></div></article>
+<article><img src="foto/cappuccino.jpg" alt="Köpüğünde kalp deseni olan cappuccino"><div><h3>Cappuccino</h3><p>Espresso, sıcak süt ve bol köpük.</p><b>120 TL</b></div></article>
+<article><img src="foto/espresso.jpg" alt="Beyaz küçük fincanda espresso"><div><h3>Espresso</h3><p>Küçük fincan, yoğun tat. Kısa molalık.</p><b>80 TL</b></div></article>
+<article><img src="foto/latte.jpg" alt="Köpüğünde yaprak deseni olan latte"><div><h3>Latte</h3><p>Bol sütlü, yumuşak içimli, ince köpüklü.</p><b>125 TL</b></div></article>
+</div><p class="not">Fiyatlar örnektir.</p></div></section>
+
+<style>
+.gal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;margin-top:36px}.gal button{grid-column:span 7;position:relative;padding:0;border:0;background:var(--sur);border-radius:10px;overflow:hidden;height:clamp(230px,32vw,400px)}
+.gal button:nth-child(2),.gal button:nth-child(3){grid-column:span 5}.gal img{height:100%;transition:transform .5s}.gal button:hover img{transform:scale(1.04)}
+.gal span{position:absolute;inset:auto 0 0;padding:44px 16px 14px;text-align:left;font-weight:600;color:#fff;background:linear-gradient(transparent,#0c0f08e6)}
+@media(max-width:640px){.gal button:nth-child(n){grid-column:1/-1}}
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);border-radius:12px;width:min(94vw,1000px);overflow:hidden}dialog::backdrop{background:#080a05e0}dialog img{max-height:76vh;object-fit:contain;background:#080a05}
+dialog div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px}dialog button{min-height:44px;padding:0 18px;border:0;border-radius:6px;background:var(--kum);color:#14180f;font-weight:800}
+</style>
+<section class="band pad" id="resimler"><div class="in"><h2>Resimler</h2><p class="lead">Büyütmek için bir fotoğrafa dokun.</p><div class="gal">
+<button type="button"><img src="foto/dag.jpg" alt="Karlı dağlara karşı taş masada kahve makinesi ve beyaz fincanlar"><span>Dağa karşı filtre kahve</span></button>
+<button type="button"><img src="foto/demleme.jpg" alt="Cam kupaya dökülen kahve"><span>Taze demleme</span></button>
+<button type="button"><img src="foto/cekirdek.jpg" alt="Kavrulmuş kahve çekirdekleri"><span>Kavrulmuş çekirdek</span></button>
+<button type="button"><img src="foto/ates.jpg" alt="Gün batımında açık arazide yanan kamp ateşi"><span>Akşam kamp ateşi</span></button>
+</div></div></section>
+<style>
+#rezervasyon{background:var(--sur)}#rezervasyon .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:36px 64px;align-items:start}
+.ilet{margin:28px 0 0}.ilet dt{color:var(--mut);font-size:15px}.ilet dd{margin:0 0 16px;font-size:20px;font-weight:600}.ilet .no{font-size:clamp(26px,3vw,34px);font-weight:500;color:var(--kum)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;background:var(--bg);border-radius:10px;padding:clamp(18px,3vw,32px)}
+form label{display:grid;gap:6px;font-weight:600;font-size:15px}form input,form select{width:100%;min-height:50px;padding:0 14px;border:1.5px solid #6b7150;border-radius:6px;background:var(--sur);color:var(--ink);font:16px Manrope,sans-serif}
+form .btn{grid-column:1/-1;border:0;justify-content:center}#sonuc{grid-column:1/-1;font-size:15px;color:var(--mut)}#sonuc.ok{color:var(--kum);font-weight:600}
+@media(max-width:820px){#rezervasyon .in{grid-template-columns:minmax(0,1fr)}}@media(max-width:400px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band pad" id="rezervasyon"><div class="in"><div><h2>Rezervasyon</h2><p class="lead">Masanı önceden ayırt, nöbet çıkışı yerin hazır olsun.</p>
+<dl class="ilet"><dt>Telefon (örnek numara)</dt><dd class="no">0 (000) 000 00 00</dd><dt>Çalışma saatleri (örnek)</dt><dd>Her gün 08.00 – 22.00</dd></dl></div>
+<form id="rez"><label>Ad<input id="ad" name="ad" required maxlength="40" autocomplete="off"></label><label>Kişi sayısı<select id="kisi"><option>1 kişi</option><option selected>2 kişi</option><option>3 kişi</option><option>4 kişi</option><option>5 kişi</option><option>6 kişi</option></select></label>
+<label>Tarih<input id="tarih" type="date" required></label><label>Saat<select id="saat"><option>08.00</option><option>10.00</option><option>12.00</option><option>14.00</option><option>16.00</option><option>18.00</option><option>20.00</option></select></label>
+<button class="btn" type="submit">Masa ayırt</button><p id="sonuc" role="status">Bu bir ödev sitesidir: form örnektir, bilgiler hiçbir yere gönderilmez.</p></form></div></section>
+</main>
+<dialog id="buyuk" aria-label="Büyük fotoğraf"><img alt=""><div><span></span><button type="button">Kapat</button></div></dialog>
+<style>
+footer{background:#0d1009}.kamo{display:block;width:100%;height:44px}footer .in{padding-block:32px 40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px 48px}footer strong{font-size:20px}footer p{color:var(--mut);font-size:15px}footer p a{text-underline-offset:3px}
+@media(max-width:700px){footer .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer><svg class="kamo" aria-hidden="true"><defs><pattern id="k" width="240" height="88" patternUnits="userSpaceOnUse"><rect width="240" height="88" fill="#4b5530"/><path d="M8 8q30-16 60 0t30 24-40 14-50-38z" fill="#23291a"/><path d="M120 0q40-6 52 14t-20 28-46-14 14-28zM196 20q22-8 36 6t-8 20-40-6 12-20z" fill="#747a4a"/><path d="M84 26q18-8 34 2t-6 16-28-18zM170 2q14-4 24 4t-10 12-14-16z" fill="#a8935a"/></pattern></defs><rect width="100%" height="44" fill="url(#k)"/></svg>
+<div class="pad"><div class="in"><div><strong>Ordu Kafe</strong><p>Ödev için hazırlanmış bir tasarımdır. Hiçbir resmî kurumla bağlantısı yoktur.</p></div>
+<p id="kaynak">Fotoğraflar <a href="https://wordpress.org/photos/">WordPress Photo Directory</a> arşivinden, CC0 lisanslı. Çekenler: <a href="https://wordpress.org/photos/photo/69867e45ee/">12Dot</a>, <a href="https://wordpress.org/photos/photo/3996acf821/">Roberto Mora</a>, <a href="https://wordpress.org/photos/photo/9536a23129/">Manjil Aryal</a>, <a href="https://wordpress.org/photos/photo/279694bfaa/">Ludwig You</a>, Alina Kakshapati (<a href="https://wordpress.org/photos/photo/20268ae9cd/">latte</a>, <a href="https://wordpress.org/photos/photo/68868a2dec/">dağ</a>), <a href="https://wordpress.org/photos/photo/69369d47c3/">danimal2026</a>, <a href="https://wordpress.org/photos/photo/12961feeb9/">Chuck Grimmett</a>, <a href="https://wordpress.org/photos/photo/366678f35f/">Chetan Vaghela</a>.</p></div></div></footer>
+<script>{const d=document.getElementById('buyuk'),i=d.querySelector('img'),s=d.querySelector('span');
+document.querySelectorAll('.gal button').forEach(b=>b.addEventListener('click',()=>{const g=b.querySelector('img');i.src=g.src;i.alt=g.alt;s.textContent=b.textContent.trim();d.showModal()}));
+d.querySelector('button').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d)d.close()});
+const g=x=>document.getElementById(x),n=new Date(),p=x=>String(x).padStart(2,'0');g('tarih').min=`${n.getFullYear()}-${p(n.getMonth()+1)}-${p(n.getDate())}`;
+g('rez').addEventListener('submit',e=>{e.preventDefault();const t=g('tarih').value.split('-').reverse().join('.'),o=g('sonuc');o.className='ok';o.textContent=`${g('ad').value.trim()}, ${t} saat ${g('saat').value}, ${g('kisi').value}. Örnek rezervasyon tamam; gerçek bir kayıt yapılmadı.`})}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),I=['ad','kisi','tarih','saat'];h?.snapshot(()=>Object.fromEntries(I.map(i=>[i,$(i).value])));h?.ready?.(d=>{for(const i of I)if(d?.[i])$(i).value=d[i]})</script>
+</body></html>
