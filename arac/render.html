@@ -1,0 +1,24 @@
+<!doctype html><meta charset="utf-8"><title>Görsel üretici</title><script type="importmap">{"imports":{"three":"../kutuphane/three.module.min.js"}}</script>
+<script type="module">
+// Aynı kareyi, ışığı ve kamerayı her seferinde biraz kaydırarak çok kez çizip ortalar: yumuşak gölge, köşe karartması ve alan derinliği böyle oluşur.
+import * as T from 'three'; import { kur } from '../js/sahne.js';
+const r = new T.WebGLRenderer({ alpha: true, preserveDrawingBuffer: true, powerPreference: 'high-performance' }); r.shadowMap.enabled = true; r.shadowMap.type = T.PCFSoftShadowMap; r.toneMapping = T.ACESFilmicToneMapping; document.body.append(r.domElement);
+const g = r.getContext(), e = g.getExtension('WEBGL_debug_renderer_info'); window.gpu = g.getParameter(e.UNMASKED_RENDERER_WEBGL);
+const hal = (i, b) => { let f = 1, s = 0; while (i) { f /= b; s += f * (i % b); i = Math.floor(i / b); } return s; };
+const kam = new T.OrthographicCamera(-1, 1, 1, -1, 0, 1), dort = m => { const s = new T.Scene(); s.add(new T.Mesh(new T.PlaneGeometry(2, 2), m)); return s; }, vs = 'varying vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0.,1.);}';
+window.ciz = async (ad, W, H, N, kalite = .86) => {
+  r.setPixelRatio(1); r.setSize(W, H); const o = kur(ad, r, { canli: false }), { scene, camera, a, key, gok } = o; o.oynat(3.1); camera.aspect = W / H; camera.updateProjectionMatrix(); if (!a.saydam) scene.background = new T.Color('#0d1009');
+  const tek = new T.WebGLRenderTarget(W, H, { type: T.HalfFloatType }), top = new T.WebGLRenderTarget(W, H, { type: T.HalfFloatType, depthBuffer: false });
+  const ekle = new T.ShaderMaterial({ uniforms: { m: { value: tek.texture }, k: { value: 1 / N } }, vertexShader: vs, fragmentShader: 'varying vec2 v;uniform sampler2D m;uniform float k;void main(){gl_FragColor=min(texture2D(m,v),vec4(12.))*k;}', blending: T.CustomBlending, blendSrc: T.OneFactor, blendDst: T.OneFactor, blendSrcAlpha: T.OneFactor, blendDstAlpha: T.OneFactor, depthTest: false, transparent: true });
+  const son = new T.ShaderMaterial({ uniforms: { m: { value: top.texture }, s: { value: a.saydam ? 0 : 1 } }, vertexShader: vs, fragmentShader: 'varying vec2 v;uniform sampler2D m;uniform float s;void main(){vec4 c=texture2D(m,v);float al=clamp(c.a,0.,1.);if(s>.5)al=1.;gl_FragColor=vec4(c.rgb/max(al,.001),1.);gl_FragColor.rgb*=1.-s*.38*smoothstep(.35,.95,length(v-.5)*1.25);\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\ngl_FragColor=vec4(gl_FragColor.rgb*al,al);}', depthTest: false, blending: T.NoBlending });
+  const q1 = dort(ekle), q2 = dort(son), goz = camera.position.clone(), b = o.bakis, k0 = key.position.clone(), n0 = a.nokta?.position.clone(), sag = new T.Vector3().setFromMatrixColumn(camera.matrixWorld, 0), ust = new T.Vector3().setFromMatrixColumn(camera.matrixWorld, 1);
+  r.setClearColor(0, 0); r.autoClear = true; r.setRenderTarget(top); r.clear();
+  for (let i = 1; i <= N; i++) {
+    const d = (x, y) => { const u = Math.sqrt(x), t = y * 6.2832; return [u * Math.cos(t), u * Math.sin(t)]; }, [lx, ly] = d(hal(i, 2), hal(i, 3)), [cx, cy] = d(hal(i, 5), hal(i, 7)), [gx, gy] = d(hal(i, 11) * .96, hal(i, 13));
+    key.position.copy(k0).add(new T.Vector3(lx, 0, ly).multiplyScalar(a.anahtar.r)); gok.position.set(gx, Math.sqrt(1 - gx * gx - gy * gy), gy).multiplyScalar(14); if (n0) a.nokta.position.copy(n0).add(new T.Vector3(lx * .3, ly * .3, cx * .3));
+    camera.position.copy(goz).addScaledVector(sag, cx * (a.odak || 0)).addScaledVector(ust, cy * (a.odak || 0)); camera.lookAt(b); camera.setViewOffset(W, H, hal(i, 2) - .5, hal(i, 3) - .5, W, H);
+    r.setRenderTarget(tek); r.clear(); r.render(scene, camera); r.autoClear = false; r.setRenderTarget(top); r.render(q1, kam); r.autoClear = true; if (i % 8 === 0) { g.finish(); await new Promise(f => setTimeout(f, 60)); }
+  }
+  r.setRenderTarget(null); r.toneMappingExposure = a.pozlama; r.render(q2, kam); const u = r.domElement.toDataURL('image/webp', kalite); o.bitir(); tek.dispose(); top.dispose(); return u;
+}; window.hazir = true;
+</script>
